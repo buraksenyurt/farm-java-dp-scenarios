@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.buraksenyurt.training.dp</groupId>
+        <artifactId>design-pattern-scenarios</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>command</artifactId>
+    <name>DP :: Command</name>
+
+    <properties>
+        <dp.mainClass>com.buraksenyurt.training.dp.command.end.Main</dp.mainClass>
+    </properties>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+    <profiles>
+        <profile>
+            <id>begin</id>
+            <properties>
+                <dp.mainClass>com.buraksenyurt.training.dp.command.begin.Main</dp.mainClass>
+            </properties>
+        </profile>
+    </profiles>
+
+</project>
