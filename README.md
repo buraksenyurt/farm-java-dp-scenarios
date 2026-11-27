@@ -125,6 +125,10 @@ Kendi denemeleriniz için bazı fikirler;
 - **adapter:** Üçüncü bir provider için adapter yazmak.
 - **command:** Oyundaki aktörü iyileştiren bir `HealCommand` ya da birden çok komutu tek hamle sayan bir makro komut yazmak.
 
+## Alıştırma Soruları
+
+Senaryoları çalıştıktan sonra [java-exams-02.md](java-exams-02.md) dosyasındaki 10 soruyla kendinizi deneyebilirsiniz. Sorular kalıpların tanımını değil, bir kalıbın ne zaman gerçekten değer ürettiğini, kalıp sırasının davranışa etkisini ve sorumluluğun nerede durması gerektiğini ölçer. Açıklamalı sürümü tarayıcıda çözmek için [Prova](https://buraksenyurt.github.io/prova/?exam=java-02) uygulamasını kullanabilirsiniz.
+
 ## Notlar
 
 - Örnekler sadelik için parasal değerlerde `double` kullanır. Gerçek projelerde `BigDecimal` *(ya da kuruş cinsinden `long`)* tercih edilmelidir. Adapter modülündeki `Amount` sınıfı bunun küçük bir örneğidir. Tutar sınırda `BigDecimal` ile doğrulanıp kuruşa çevrilir. `Math.round(1.005 * 100)` ifadesinin 100, `String.format("%.2f", 1.005)` ifadesinin ise 1.01 vermesi, `double` ile para tutmanın neden riskli olduğunu gösterir.
